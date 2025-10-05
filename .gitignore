@@ -1,0 +1,39 @@
+# === Node & Dependencies ===
+node_modules/
+pnpm-lock.yaml
+yarn.lock
+package-lock.json
+bun.lockb
+
+# === Build Output ===
+dist/
+.build/
+.output/
+.cache/
+.tmp/
+.temp/
+.astro/
+.vercel/
+.netlify/
+
+# === Environment & Config ===
+.env
+.env.*
+!.env.example
+
+# === Editor & System Files ===
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.log
+*.pid
+*.seed
+*.tgz
+
+# === Testing ===
+coverage/
+.nyc_output/
+
+# === Astro specific caches ===
+astro.config.mjs.timestamp-
